@@ -39,9 +39,13 @@ To keep the first version achievable, use placeholder art and simple rules where
 
 These are deferred, not removed from the original vision.
 
+## Camera direction
+
+Use a **free camera** that can move around the world and change viewing angle. It should support both close, Minecraft-like exploration and a higher, WorldBox-like overview. The exact controls and camera limits remain to be defined.
+
 ## Decisions still open
 
-- Exact camera perspective and controls.
+- Exact camera controls and limits.
 - Whether terrain is fully voxel-based or uses another block-like representation.
 - First creature type and its behavior.
 - Game engine and technical architecture.
