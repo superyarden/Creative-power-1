@@ -43,6 +43,24 @@ The two editing modes should work together rather than being separate prototype 
 - A simple simulation loop so creatures can move and interact with their environment.
 - Basic visual feedback when the player changes the world.
 
+## First living creatures
+
+The first prototype will include exactly three simple creature types:
+
+- Chickens
+- Sheep
+- Cows
+
+The prototype should test a basic life simulation for these creatures, including:
+
+- Movement around the world.
+- Hunger and eating suitable food.
+- Reproduction.
+- Aging and death.
+- Basic interaction with the environment.
+
+Keep the initial behavior simple and understandable. These are the first test creatures, not a limit on the full game's future species.
+
 ## Prototype boundaries
 
 To keep the first version achievable, use placeholder art and simple rules where needed. Complex governments, advanced technology, full economies, large ecosystems, multiplayer, progression, and final graphics are outside the first prototype unless later approved.
