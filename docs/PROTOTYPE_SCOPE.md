@@ -82,6 +82,10 @@ These are deferred, not removed from the original vision.
 
 Use a **free camera** that can move around the world and change viewing angle. It should support both close, Minecraft-like exploration and a higher, WorldBox-like overview. The exact controls and camera limits remain to be defined.
 
+## Engine
+
+The prototype will be built with **Godot 4**. The target platforms remain Windows and Android.
+
 ## Decisions still open
 
 - Exact camera controls and limits.
