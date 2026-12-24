@@ -61,6 +61,17 @@ The prototype should test a basic life simulation for these creatures, including
 
 Keep the initial behavior simple and understandable. These are the first test creatures, not a limit on the full game's future species.
 
+## Creature visual direction
+
+The first chickens, sheep, and cows should use a hybrid style between **low-poly 3D** and **Minecraft-like blockiness**:
+
+- Clearly 3D models, not 2D sprites.
+- Simple, chunky shapes with a block-inspired silhouette.
+- Not made entirely from rigid cubes; use some rounded or angled forms to make the animals recognizable and lively.
+- Keep the models lightweight and readable at both close and distant camera views.
+
+This is a prototype art direction, not a final art specification.
+
 ## Prototype boundaries
 
 To keep the first version achievable, use placeholder art and simple rules where needed. Complex governments, advanced technology, full economies, large ecosystems, multiplayer, progression, and final graphics are outside the first prototype unless later approved.
