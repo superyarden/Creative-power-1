@@ -1,0 +1,54 @@
+# Creative Power — Prototype Scope (Draft)
+
+## Purpose
+
+Build a small, playable prototype of the original Creative Power concept. This is a technical and gameplay proof of concept, not a reduced replacement for the full game.
+
+The prototype should help verify that the core idea works: the player can shape a world, introduce life, and observe the world responding.
+
+## Creative direction
+
+Use a visual and gameplay direction inspired by a combination of:
+
+- **Minecraft:** a readable, block-based 3D world and a clear sense of interacting with the environment.
+- **WorldBox:** god-game interactions, world editing, introducing life, and observing systems evolve.
+
+These are reference points. The prototype should still express Creative Power's own identity.
+
+## Core prototype loop
+
+1. Explore and inspect a small world.
+2. Create or remove parts of the terrain.
+3. Add basic life forms to the world.
+4. Let the simulation run.
+5. Observe simple consequences of changes in the world.
+6. Make further changes and see how the world responds.
+
+## Minimum systems to test
+
+- A small 3D world with block-based or similarly clear terrain.
+- Basic camera and world navigation.
+- Simple terrain editing.
+- A way to add and remove at least one basic type of living creature.
+- A simple simulation loop so creatures can move and interact with their environment.
+- Basic visual feedback when the player changes the world.
+
+## Prototype boundaries
+
+To keep the first version achievable, use placeholder art and simple rules where needed. Complex governments, advanced technology, full economies, large ecosystems, multiplayer, progression, and final graphics are outside the first prototype unless later approved.
+
+These are deferred, not removed from the original vision.
+
+## Decisions still open
+
+- Exact camera perspective and controls.
+- Whether terrain is fully voxel-based or uses another block-like representation.
+- First creature type and its behavior.
+- Game engine and technical architecture.
+- Exact visual style and performance targets.
+
+## Success criteria
+
+The prototype is successful if it demonstrates a stable playable loop in which the player can modify a small world, introduce life, and observe understandable changes without the core systems breaking.
+
+This document describes a proposed first scope. It does not finalize the full game's design.
