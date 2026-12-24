@@ -24,6 +24,16 @@ These are reference points. The prototype should still express Creative Power's 
 5. Observe simple consequences of changes in the world.
 6. Make further changes and see how the world responds.
 
+## World editing approach
+
+The prototype combines all three terrain-editing approaches:
+
+1. **Individual block editing:** place and remove individual blocks, Minecraft-style.
+2. **God-game tools:** use tools or brushes to raise and lower terrain and create or modify features such as water and vegetation.
+3. **Combined workflow:** allow both precise block-level changes and broad area edits in the same world.
+
+The two editing modes should work together rather than being separate prototype choices.
+
 ## Minimum systems to test
 
 - A small 3D world with block-based or similarly clear terrain.
