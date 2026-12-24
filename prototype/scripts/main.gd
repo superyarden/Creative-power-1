@@ -37,6 +37,8 @@ func _process(delta: float) -> void:
 		input_dir = input_dir.normalized()
 		var forward := -camera_pivot.global_basis.z
 		var right := camera_pivot.global_basis.x
+		forward.y = 0.0
+		right.y = 0.0
 		var movement := right * input_dir.x + forward * input_dir.z
 		movement.y += input_dir.y
 		camera_pivot.position += movement.normalized() * MOVE_SPEED * delta
